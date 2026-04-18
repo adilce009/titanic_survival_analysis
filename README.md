@@ -27,5 +27,10 @@ Estimate survival probabilities and analyze feature impact using Bayesian method
 - PyMC, ArviZ
 - Matplotlib, Seaborn
 
-## How to Run
-1. Install dependencies:
+## Required libraries
+pandas
+numpy
+matplotlib
+seaborn
+pymc
+arviz
